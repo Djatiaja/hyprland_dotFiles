@@ -17,3 +17,5 @@ Cache/
 .config/Code/
 .config/Code\ -\ OSS/
 .config/rclone/
+
+.config/gh/
