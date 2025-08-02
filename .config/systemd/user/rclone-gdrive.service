@@ -1,0 +1,21 @@
+[Unit]
+Description=Mount Google Drive with rclone
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/rclone mount GoogleDrive: /home/djamgt/GoogleDrive \
+    --vfs-cache-mode writes \
+    --dir-cache-time 1h \
+    --poll-interval 15s \
+    --log-level INFO \
+    --timeout 1h \
+    --umask 002 \
+    --allow-other \
+    --fuse-flag sync_read
+ExecStop=/bin/fusermount -u /home/djamgt/GoogleDrive
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

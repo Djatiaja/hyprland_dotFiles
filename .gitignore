@@ -1,0 +1,19 @@
+# Abaikan cache dan file sementara
+.cache/
+Cache/
+*.log
+*.lock
+*.bak
+*.swp
+
+# File sensitif
+*.key
+*.secret
+
+# Folder besar yang tidak perlu di-backup
+.config/discordcanary/
+.config/discord/
+.config/Postman/
+.config/Code/
+.config/Code\ -\ OSS/
+.config/rclone/

@@ -1,0 +1,31 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$SelectAll">
+      <i c="1" l="1753975164880" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="3" l="1753975165053" />
+    </e>
+    <e n="EditorDeleteToWordStart">
+      <i c="1" l="1753974945336" />
+    </e>
+    <e n="OpenFile">
+      <i c="1" l="1753975023407" />
+    </e>
+    <e n="ShowProjectStructureSettings">
+      <i c="1" l="1753975007886" />
+    </e>
+    <e n="WelcomeScreen.CreateNewProject">
+      <i c="1" l="1753974692068" />
+    </e>
+    <e n="com.intellij.ide.ReopenProjectAction">
+      <i c="1" l="1753974993532" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="1" l="1753974998256" />
+    </e>
+    <e n="flutter.NewProject.welcome">
+      <i c="2" l="1753975072001" />
+    </e>
+  </component>
+</application>

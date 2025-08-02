@@ -1,0 +1,19 @@
+<application>
+  <component name="ProjectManager">
+    <defaultProject>
+      <component name="AutoImportSettings">
+        <option name="autoReloadType" value="NONE" />
+      </component>
+      <component name="WindowStateProjectService">
+        <state x="748" y="341" key="FileChooserDialogImpl" timestamp="1753975153952">
+          <screen x="0" y="0" width="1920" height="1080" />
+        </state>
+        <state x="748" y="341" key="FileChooserDialogImpl/0.0.1920.1080" timestamp="1753975153952" />
+        <state x="560" y="217" width="800" height="706" key="new project wizard" timestamp="1753975168598">
+          <screen x="0" y="0" width="1920" height="1080" />
+        </state>
+        <state x="560" y="217" width="800" height="706" key="new project wizard/0.0.1920.1080" timestamp="1753975168598" />
+      </component>
+    </defaultProject>
+  </component>
+</application>
